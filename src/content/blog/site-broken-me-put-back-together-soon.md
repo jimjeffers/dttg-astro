@@ -1,0 +1,12 @@
+---
+layout: post
+author: Jim Jeffers
+permalink: /2005/12/26/site-broken-me-put-back-together-soon
+title: "Site broken; me put back together soon."
+excerpt:
+  Yeah I messed things up.  Now I'm too tired to finish.  So much for live testing.. oh well it's a per
+pubDate: 2005-12-26
+rawHtml: true
+---
+
+Yeah I messed things up.  Now I'm too tired to finish.  So much for live testing.. oh well it's a personal site I can do whatever I want.

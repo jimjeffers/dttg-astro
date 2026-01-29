@@ -1,0 +1,41 @@
+---
+import { getCollection, render } from 'astro:content';
+import PostLayout from '../layouts/PostLayout.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', ({ data }) => data.published !== false);
+
+  const sortedPosts = posts.sort((a, b) => {
+    const dateA = a.data.pubDate?.valueOf() || 0;
+    const dateB = b.data.pubDate?.valueOf() || 0;
+    return dateB - dateA;
+  });
+
+  return sortedPosts.map((post, index) => {
+    // Use permalink if specified, otherwise use the post ID (slug from filename)
+    const slug = post.data.permalink
+      ? post.data.permalink.replace(/^\/|\/$/g, '')
+      : post.id;
+
+    return {
+      params: { slug },
+      props: {
+        post,
+        prevPost: sortedPosts[index + 1], // Older post
+        nextPost: sortedPosts[index - 1], // Newer post
+      },
+    };
+  });
+}
+
+const { post, prevPost, nextPost } = Astro.props;
+const rendered = await render(post);
+const { Content } = rendered;
+
+// For HTML posts, we can still use the rendered content since markdown
+// will pass through raw HTML blocks
+---
+
+<PostLayout post={post} prevPost={prevPost} nextPost={nextPost}>
+  <Content />
+</PostLayout>

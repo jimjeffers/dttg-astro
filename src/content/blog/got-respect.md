@@ -1,0 +1,12 @@
+---
+layout: post
+author: Jim Jeffers
+permalink: /2006/01/22/got-respect
+title: "Got respect?"
+excerpt:
+  Surprisingly my site got <a href="http://cssliquid.com/2006/gallery/donttrustthisguycom/">featured on
+pubDate: 2006-01-22
+rawHtml: true
+---
+
+Surprisingly my site got <a href="http://cssliquid.com/2006/gallery/donttrustthisguycom/">featured on Liquid designs</a> a site showcasing liquid layouts.  Very cool especially becuase this is only the half-baked concept.  Thanks guys!

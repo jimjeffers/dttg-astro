@@ -1,0 +1,12 @@
+---
+layout: post
+author: Jim Jeffers
+permalink: /2006/02/11/add-this-to-my-list-of-movies-to-see
+title: "Add this to my list of movies to see."
+excerpt:
+  <a href="http://www.apple.com/trailers/sony/whywefight/trailer/">Why We Fight</a> is a detailed docum
+pubDate: 2006-02-11
+rawHtml: true
+---
+
+<a href="http://www.apple.com/trailers/sony/whywefight/trailer/">Why We Fight</a> is a detailed documentary looking at our country and the war machine it has become.

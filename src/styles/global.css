@@ -1,0 +1,107 @@
+/* Font imports */
+@import "@fontsource-variable/inter/index.css";
+@import "@fontsource/playfair-display/400.css";
+@import "@fontsource/playfair-display/700.css";
+
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* Dark mode variant */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Theme matching DTTG design */
+@theme {
+  /* Brand colors */
+  --color-dttg-brown: #301f15;
+  --color-dttg-brown-light: #4a3527;
+  --color-dttg-link: #0074AE;
+  --color-dttg-link-hover: #005a87;
+  --color-dttg-link-visited: #50aad7;
+  --color-dttg-tan: #CABFB4;
+  --color-dttg-tan-light: #e8e2db;
+
+  /* Dark mode colors */
+  --color-dttg-dark-bg: #1a1410;
+  --color-dttg-dark-surface: #2a2420;
+  --color-dttg-dark-text: #e8e2db;
+
+  /* Typography */
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", monospace;
+}
+
+/* Base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    @apply bg-white text-gray-900 antialiased;
+    @apply dark:bg-dttg-dark-bg dark:text-dttg-dark-text;
+  }
+
+  a {
+    color: var(--color-dttg-link);
+    text-decoration: none;
+    @apply transition-colors duration-200;
+  }
+
+  a:visited {
+    color: var(--color-dttg-link-visited);
+  }
+
+  a:hover {
+    color: var(--color-dttg-link-hover);
+    text-decoration: underline;
+  }
+
+  /* Dark mode link colors */
+  .dark a {
+    @apply text-blue-400;
+  }
+
+  .dark a:visited {
+    @apply text-blue-300;
+  }
+
+  .dark a:hover {
+    @apply text-blue-200;
+  }
+}
+
+/* Typography plugin customization */
+@layer components {
+  .prose {
+    --tw-prose-body: #333;
+    --tw-prose-headings: var(--color-dttg-brown);
+    --tw-prose-links: var(--color-dttg-link);
+    --tw-prose-code: var(--color-dttg-brown);
+    max-width: 720px;
+  }
+
+  .dark .prose {
+    --tw-prose-body: var(--color-dttg-dark-text);
+    --tw-prose-headings: var(--color-dttg-tan);
+    --tw-prose-links: #60a5fa;
+    --tw-prose-code: var(--color-dttg-tan);
+  }
+}
+
+/* Pullquote component */
+@layer components {
+  .pullquote {
+    @apply relative pl-6 border-l-4 border-dttg-tan italic text-xl text-gray-600;
+    @apply dark:text-gray-300 dark:border-dttg-brown-light;
+  }
+
+  .pullquote-right {
+    @apply float-right ml-8 mb-4 w-1/3 text-right border-l-0 border-r-4 pl-0 pr-6;
+  }
+
+  .pullquote-left {
+    @apply float-left mr-8 mb-4 w-1/3;
+  }
+}

@@ -1,0 +1,12 @@
+---
+layout: post
+author: Jim Jeffers
+permalink: /2005/12/27/easy-file-uploads-with-ruby-on-rails
+title: "Easy File Uploads with Ruby on Rails."
+excerpt:
+  <p>This is nifty... <a href="http://www.kanthak.net/opensource/file_column/">check out this</a> file_
+pubDate: 2005-12-27
+rawHtml: true
+---
+
+<p>This is nifty... <a href="http://www.kanthak.net/opensource/file_column/">check out this</a> file_column behavior for Ruby on Rails.  Wow that looks damn easy.</p>

@@ -1,0 +1,55 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import DarkModeToggle from '../components/DarkModeToggle.astro';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  post: CollectionEntry<'blog'>;
+  prevPost?: CollectionEntry<'blog'>;
+  nextPost?: CollectionEntry<'blog'>;
+}
+
+const { post } = Astro.props;
+const { title, pubDate, excerpt } = post.data;
+
+const formattedDate = pubDate?.toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: '2-digit'
+});
+
+const isoDate = pubDate?.toISOString().split('T')[0];
+---
+
+<BaseLayout title={title} description={excerpt}>
+  <a href="/" title="Return to the table of contents." class="fixed top-4 left-4 z-50 block w-8 h-8 opacity-50 hover:opacity-100 transition-opacity">
+    <img src="/images/icon_table_of_contents.svg" alt="Table of Contents" class="w-full h-full dark:invert">
+  </a>
+
+  <div class="fixed top-4 right-4 z-50">
+    <DarkModeToggle />
+  </div>
+
+  <article class="post relative mx-auto max-w-3xl px-6 py-8 md:px-12 bg-white dark:bg-dttg-dark-surface shadow-lg min-h-screen">
+    <header class="mb-12">
+      <time datetime={isoDate} class="block text-dttg-tan dark:text-dttg-tan text-lg mt-12 md:mt-24">
+        {formattedDate}
+      </time>
+      <h1 class="font-display text-3xl md:text-5xl lg:text-6xl font-bold text-dttg-brown dark:text-dttg-tan mt-2 leading-tight">
+        {title}
+      </h1>
+    </header>
+
+    <section class="prose prose-lg dark:prose-invert max-w-none">
+      <slot />
+    </section>
+
+    <footer class="border-t-2 border-gray-200 dark:border-gray-700 mt-24 pt-8 text-gray-600 dark:text-gray-400 text-sm pb-8">
+      <p>
+        <a href="https://donttrustthisguy.com">DontTrustThisGuy.com</a> is authored by Jim Jeffers,
+        a web consultant currently residing in Phoenix, AZ.
+      </p>
+      <p class="mt-4">All content and images &copy; 2005-{new Date().getFullYear()} <a href="https://jimjeffers.com">Jim Jeffers</a>.</p>
+    </footer>
+  </article>
+</BaseLayout>

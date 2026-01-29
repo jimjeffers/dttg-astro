@@ -1,0 +1,11 @@
+---
+interface Props {
+  align?: 'left' | 'right';
+}
+
+const { align = 'right' } = Astro.props;
+---
+
+<aside class:list={['pullquote', `pullquote-${align}`]}>
+  <slot />
+</aside>

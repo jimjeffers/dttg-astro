@@ -1,0 +1,15 @@
+---
+layout: post
+author: Jim Jeffers
+permalink: /2005/12/13/blogging-in-style-ordered-list
+title: "Blogging in Style: Ordered List"
+excerpt:
+  I'm going to be working on re-theming this blog shortly so I'm looking for some good inspiration.  If 
+pubDate: 2005-12-13
+rawHtml: true
+---
+
+I'm going to be working on re-theming this blog shortly so I'm looking for some good inspiration.  If I find anything I like I'll be sure to share it with you along with my two cents.  So with  that here's my first go:
+
+<a href="http://orderedlist.com/">Ordered List</a>
+This is the blog of Steve Smith who created the awesome <a href="http://orderedlist.com/wordpress-plugins/wp-tiger-administration/">WP-Tiger-Admin</a> plugin.  His old blog was pretty slick but this new redesign really sets his apart.  I like the large font and simplistic layout; it makes the site very easy and enjoyable to read. I totally dig it.

@@ -1,0 +1,12 @@
+---
+layout: post
+author: Jim Jeffers
+permalink: /2005/12/28/fast-cgi-to-be-revamped-on-apache
+title: "Fast CGI to be Revamped on Apache."
+excerpt:
+  <p><a href="http://weblog.rubyonrails.com/articles/2005/12/29/apache-gets-serious-about-fastcgi">Whoa
+pubDate: 2005-12-28
+rawHtml: true
+---
+
+<p><a href="http://weblog.rubyonrails.com/articles/2005/12/29/apache-gets-serious-about-fastcgi">Whoa! Apache decides to officially revamp Fast CGI support.</a> Ruby on Rails is starting to influence and revive life into once dormant technologies!  Sounds like mod_fcgi will be revamped as mod_proxy_fcgi.</p>

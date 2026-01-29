@@ -1,0 +1,12 @@
+---
+layout: post
+author: Jim Jeffers
+permalink: /2006/01/27/the-ultimate-showdown
+title: "The Ultimate Showdown."
+excerpt:
+  <a href="http://albinoblacksheep.com/flash/showdown">The Ultimate Showdown</a> is probably one of the
+pubDate: 2006-01-27
+rawHtml: true
+---
+
+<a href="http://albinoblacksheep.com/flash/showdown">The Ultimate Showdown</a> is probably one of the funniest things I've ever seen.  <span style="text-decoration: line-through;">Kudos</span> <strong>mad props</strong> to <a href="http://www.iamynnus.com">Sunny</a> for sharing that with me.

@@ -1,0 +1,13 @@
+---
+layout: post
+author: Jim Jeffers
+permalink: /2005/12/13/ruby-on-rails-1-0-is-here
+title: "Ruby On Rails 1.0 Is Here!"
+excerpt:
+  Today Ruby on Rails 1.0 was finally released.
+pubDate: 2005-12-13
+rawHtml: true
+---
+
+<p>Today <a href="http://www.rubyonrails.org/">Ruby on Rails 1.0</a> was finally released.  There were two final release candidates that popped up over the last two weeks so I'm not surprised to see it here today.  But what is surprising is the entire redesign of the Rails website.  Check out <a href="http://weblog.rubyonrails.org/articles/2005/12/13/rails-1-0-party-like-its-one-oh-oh">David's post</a> to learn more about 1.0!</p>
+<p>If you're interested in starting up a Rails application of your own I recommend looking into grabbing an account at <a href="http://www.site5.com">Site5</a>, <a href="http://www.dreamhost.com">DreamHost</a>, or <a href="http://www.textdrive.com">TextDrive</a> as they all offer stable shared hosting environments for Rails and should be upgrading their servers to 1.0 in the next couple of days if they haven't already!</p>
