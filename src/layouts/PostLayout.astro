@@ -22,6 +22,9 @@ const isoDate = pubDate?.toISOString().split('T')[0];
 ---
 
 <BaseLayout title={title} description={excerpt}>
+  <!-- Mobile gradient overlay for nav visibility -->
+  <div class="fixed top-0 left-0 right-0 h-16 z-40 pointer-events-none md:hidden bg-gradient-to-b from-white to-transparent dark:from-dttg-dark-bg dark:to-transparent"></div>
+
   <a href="/" title="Return to the table of contents." class="fixed top-4 left-4 z-50 block w-8 h-8 opacity-50 hover:opacity-100 transition-opacity">
     <img src="/images/icon_table_of_contents.svg" alt="Table of Contents" class="w-full h-full dark:invert">
   </a>
@@ -47,7 +50,7 @@ const isoDate = pubDate?.toISOString().split('T')[0];
     <footer class="border-t-2 border-gray-200 dark:border-gray-700 mt-24 pt-8 text-gray-600 dark:text-gray-400 text-sm pb-8">
       <p>
         <a href="https://donttrustthisguy.com">DontTrustThisGuy.com</a> is authored by Jim Jeffers,
-        a web consultant currently residing in Phoenix, AZ.
+        a web consultant currently residing in Portland, OR.
       </p>
       <p class="mt-4">All content and images &copy; 2005-{new Date().getFullYear()} <a href="https://jimjeffers.com">Jim Jeffers</a>.</p>
     </footer>
